@@ -1,0 +1,63 @@
+.pregame-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+
+.pregame-setup h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #007bff, #28a745);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.game-mode-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.game-mode-selection button {
+  padding: 15px 30px;
+  font-size: 16px;
+  min-width: 200px;
+}
+
+.game-sidebar {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.unit-name, .unit-hp, .unit-attack {
+  font-size: 8px;
+  line-height: 1;
+  margin: 1px 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card-type {
+  font-size: 10px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+.graveyard-card {
+  font-size: 10px;
+  padding: 2px 4px;
+  background-color: #555;
+  border-radius: 2px;
+  margin: 1px;
+}

@@ -1,0 +1,192 @@
+.game-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+}
+
+.game-board {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 60px);
+  grid-template-rows: repeat(7, 60px);
+  gap: 2px;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.board-tile {
+  width: 60px;
+  height: 60px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.board-tile:hover {
+  background-color: #e0e0e0;
+}
+
+.board-tile.highlighted-move {
+  background-color: #90EE90;
+}
+
+.board-tile.highlighted-attack {
+  background-color: #FFB6C1;
+}
+
+.board-tile.highlighted-deploy {
+  background-color: #87CEEB;
+}
+
+.board-tile.selected {
+  background-color: #FFD700;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+.unit {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.unit.player1 {
+  background-color: #4CAF50;
+}
+
+.unit.player2 {
+  background-color: #f44336;
+}
+
+.unit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.unit.facedown {
+  background-color: #666;
+}
+
+.player-panel {
+  width: 300px;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.player-info {
+  text-align: center;
+  padding: 10px;
+  background-color: #333;
+  border-radius: 6px;
+}
+
+.player-info.active {
+  background-color: #007bff;
+}
+
+.hand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.card {
+  background-color: #444;
+  border: 1px solid #666;
+  border-radius: 4px;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  text-align: center;
+  transition: all 0.2s;
+  min-width: 80px;
+}
+
+.card:hover {
+  background-color: #555;
+  transform: translateY(-2px);
+}
+
+.card.selected {
+  background-color: #007bff;
+  border-color: #0056b3;
+}
+
+.game-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 15px;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.game-log {
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: #1a1a1a;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.game-log p {
+  margin-bottom: 5px;
+  color: #ccc;
+}
+
+.phase-indicator {
+  text-align: center;
+  padding: 10px;
+  background-color: #333;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.winner-announcement {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #28a745;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
